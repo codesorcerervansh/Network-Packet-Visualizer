@@ -1,0 +1,5 @@
+foreach(test_name test_graph test_minheap test_dijkstra test_networkmanager)
+    add_executable(${test_name} ${test_name}.cpp)
+    target_link_libraries(${test_name} PRIVATE nprs_core)
+    add_test(NAME ${test_name} COMMAND ${test_name})
+endforeach()
